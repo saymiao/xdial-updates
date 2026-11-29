@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "revision": 1795983819893,
+  "channel": "stable",
+  "generatedAt": "2026-11-29T20:23:39Z",
+  "release": {
+    "tag": "v0.9.11",
+    "version": "0.9.11",
+    "build": "1795979515",
+    "minimumSystemVersion": "15.0",
+    "publishedAt": "2026-11-29T19:22:22Z",
+    "releaseNotes": "- 修复与单独安装的 Tailscale 同时使用时网络变慢、甚至一连上 XDial 就断网的问题。此前 XDial 会接管 Tailscale 自身的连接，使它只能绕道中继、网速明显下降；系统 DNS 使用 Tailscale MagicDNS 时，连上 XDial 后网址全部解析失败，ssh 等直接访问 Tailnet 设备的连接也不通。现在 XDial 不再接管其他 VPN 自身的流量，并按系统路由表选定的网卡发出连接。\n- 修复切换网络或关闭其他 VPN 的出口节点后，XDial 仍停留在旧网卡上、直连全部不通的问题。\n- 修复 macOS 屏幕共享“高性能”模式经 XDial 连接时收不到画面数据的问题，包括通过内置 Tailscale 连接、以及被控的 Mac 也在运行 XDial 的情况。\n- 提升屏幕共享、视频通话等大流量 UDP 连接的转发效率，降低 CPU 占用。",
+    "archiveURL": "https://github.com/kafeifei/XDial/releases/download/v0.9.11/XDial-v0.9.11.zip",
+    "archiveSize": 56566598,
+    "archiveSHA256": "3f583e75080f098cf75729ec7fe4862fd4136c534610059372b8aea0dfa338b4"
+  }
+}

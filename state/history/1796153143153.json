@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "revision": 1796153143153,
+  "channel": "stable",
+  "generatedAt": "2026-12-01T19:25:43Z",
+  "release": {
+    "tag": "v0.9.12",
+    "version": "0.9.12",
+    "build": "1796152538",
+    "minimumSystemVersion": "15.0",
+    "publishedAt": "2026-12-01T19:25:27Z",
+    "releaseNotes": "- 安全修复：更新 AnyConnect 连接所用的 DTLS 加密通道组件，修复其中多处握手校验和数据包校验不严的问题，避免异常或伪造的数据干扰连接。建议所有用户尽快更新。",
+    "archiveURL": "https://github.com/kafeifei/XDial/releases/download/v0.9.12/XDial-v0.9.12.zip",
+    "archiveSize": 56938827,
+    "archiveSHA256": "f78784b2f510249222ffa5a139db2c591dac7e6b23998044fa588d82c393c5b7"
+  }
+}
